@@ -62,7 +62,7 @@
   <h1 class="hero-name fade-launch">Sudharsan N</h1>
   <h2 class="hero-role fade-launch">Cloud DevOps Engineer</h2>
   <p class="hero-tagline fade-launch">Building <span class="em-accent">resilient</span>, <span class="em-accent">automated</span> & <span class="em-accent">observable</span> cloud platforms</p>
-    <p class="hero-intro fade-launch">I design and automate cloud-native infrastructure across <strong>AWS</strong> & <strong>Azure</strong>, turning manual ops into secure, repeatable delivery flows. Focus areas: infrastructure as code, container platforms, CI/CD pipeline hardening, and high-availability patterns that improve velocity & reliability.</p>
+    <p class="hero-intro fade-launch">I design and automate cloud-native infrastructure across <strong>AWS</strong> & <strong>Azure</strong>, turning manual ops into secure, repeatable delivery flows. Focus areas: infrastructure as code, container platforms, CI/CD pipeline hardening, and high-availability patterns that improve velocity & reliability. Currently at SailPoint Inc., deploying microservices on AWS EKS with Terraform, ArgoCD and Helm.</p>
       <div class="cta-row fade-launch">
   <button class="btn" id="open-resume" type="button"><i class="fa fa-file"></i> Resume</button>
         <a class="btn btn-outline" href="https://www.linkedin.com/in/n-sudharsan/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
@@ -75,12 +75,32 @@
     <section id="experience" class="fade-in" aria-labelledby="exp-title">
       <h2 class="section-title" id="exp-title">Experience</h2>
       <div class="experience-list" role="list">
+        <!-- Current Role: SailPoint -->
+        <article class="exp-item" role="listitem" aria-labelledby="exp-sailpoint-role">
+          <header class="exp-header">
+            <div class="exp-header-main">
+              <h3 id="exp-sailpoint-role" class="exp-title">Cloud DevOps Engineer</h3>
+              <div class="exp-company">SailPoint Inc. <span class="exp-sep" aria-hidden="true">•</span> Jan 2026 – Present <span class="exp-sep" aria-hidden="true">•</span> Remote, India</div>
+            </div>
+          </header>
+          <ul class="exp-points">
+            <li>Deploy and operate microservices on AWS EKS using Terraform, ArgoCD, GitHub Actions and Jenkins.</li>
+            <li>Accelerated the Kustomize-to-Helm migration of 200+ services, streamlining the process to move more services in less time.</li>
+            <li>Played a key role in rolling out an NGINX sidecar across all deployed microservices.</li>
+            <li>Used Cursor AI to build automations that ease the team's workflow, showcasing AI skills across the team.</li>
+            <li>Work with Temporal namespaces and Podman.</li>
+          </ul>
+          <ul class="exp-tags" aria-label="Technologies">
+            <li>AWS</li><li>EKS</li><li>Terraform</li><li>ArgoCD</li><li>Helm</li><li>GitHub Actions</li><li>Jenkins</li><li>Podman</li><li>Temporal</li>
+          </ul>
+        </article>
+
         <!-- Promoted Role -->
         <article class="exp-item" role="listitem" aria-labelledby="exp-senior-role">
           <header class="exp-header">
             <div class="exp-header-main">
               <h3 id="exp-senior-role" class="exp-title">Cloud DevOps Engineer II</h3>
-              <div class="exp-company">HP Inc R&D <span class="exp-sep" aria-hidden="true">•</span> Nov 2025 – Present <span class="exp-sep" aria-hidden="true">•</span> Bangalore, India</div>
+              <div class="exp-company">HP Inc R&D <span class="exp-sep" aria-hidden="true">•</span> Nov 2025 – Jan 2026 <span class="exp-sep" aria-hidden="true">•</span> Bangalore, India</div>
             </div>
           </header>
           <p class="exp-summary">Promoted role focusing on API gateway architecture and platform integration for AI services.</p>
@@ -158,6 +178,10 @@
           <ul class="skill-list" aria-label="DevOps & Automation">
             <li class="skill-chip">CI/CD</li>
             <li class="skill-chip">GitHub Actions</li>
+            <li class="skill-chip">Jenkins</li>
+            <li class="skill-chip">ArgoCD</li>
+            <li class="skill-chip">Temporal</li>
+            <li class="skill-chip">Cursor AI Automation</li>
             <li class="skill-chip">Azure DevOps</li>
             <li class="skill-chip">Terraform</li>
             <li class="skill-chip">CloudFormation</li>
@@ -174,6 +198,8 @@
           <ul class="skill-list" aria-label="Containers & Runtime">
             <li class="skill-chip">Docker</li>
             <li class="skill-chip">Kubernetes</li>
+            <li class="skill-chip">EKS</li>
+            <li class="skill-chip">Podman</li>
             <li class="skill-chip">Helm</li>
             <li class="skill-chip">KrakenD</li>
             <li class="skill-chip">Serverless</li>
@@ -241,12 +267,24 @@
     <!-- Projects -->
     <section id="projects" class="fade-in" aria-labelledby="proj-title">
       <h2 class="section-title" id="proj-title">Projects</h2>
+      <div class="project-year-group" aria-label="Projects 2026">
+        <!-- Most recent first -->
+        <article class="project-card" aria-labelledby="proj-helm-migration" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+          <div class="project-head">
+            <h3 id="proj-helm-migration" itemprop="name"><i class="fa fa-ship"></i> Kustomize-to-Helm Migration – 200+ Services</h3>
+            <div class="project-period" itemprop="dateCreated" content="2026-01">2026</div>
+          </div>
+          <p itemprop="description">Accelerated the migration of 200+ services, streamlining the process to move more services in less time.</p>
+          <ul class="project-tags" itemprop="programmingLanguage"><li>Helm</li><li>Kustomize</li><li>Kubernetes</li><li>EKS</li></ul>
+          <meta itemprop="applicationCategory" content="Platform Engineering" />
+        </article>
+      </div>
       <div class="project-year-group" aria-label="Projects 2025 – 2024">
         <!-- Most recent first -->
         <article class="project-card" aria-labelledby="proj-ai-gateway" itemscope itemtype="https://schema.org/SoftwareSourceCode">
           <div class="project-head">
             <h3 id="proj-ai-gateway" itemprop="name"><i class="fa fa-network-wired"></i> Global AI Gateway – Vendor-agnostic KrakenD</h3>
-            <div class="project-period" itemprop="dateCreated" content="2025-11">2025 – Present</div>
+            <div class="project-period" itemprop="dateCreated" content="2025-11">2025 – Jan 2026</div>
           </div>
           <p itemprop="description">Built a vendor-agnostic AI Gateway using KrakenD to centralize routing of cloud-hosted AI and traditional ML models through HPIP Authz, simplifying integrations and standardizing security across model providers.</p>
           <ul class="project-impact">
@@ -377,6 +415,12 @@
     <section id="certifications" class="fade-in" aria-labelledby="cert-title">
       <h2 class="section-title" id="cert-title">Certifications & Learning</h2>
       <div class="cert-grid compact-certs" role="list">
+        <article class="cert-card" role="listitem">
+          <h3 class="cert-title">AWS Certified Cloud Practitioner</h3>
+          <div class="cert-issuer">Amazon Web Services</div>
+          <p class="cert-note">Valid till Nov 2029.</p>
+          <ul class="cert-tech"><li>AWS</li></ul>
+        </article>
         <article class="cert-card" role="listitem">
           <h3 class="cert-title">Microsoft Azure (Course)</h3>
           <div class="cert-issuer">Instructor: Memi Lavi</div>
